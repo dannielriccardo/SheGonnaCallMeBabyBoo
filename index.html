@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("shrek.jpeg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
+
+    .welcome-box {
+      background: white;
+      width: 90%;
+      height: 800px;
+      margin: 120px auto 0 auto;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+      padding: 20px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .slideshow {
+      flex: 1;
+      height: 90%;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    .slides {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      animation: slide 14s infinite; 
+    }
+
+    .slide {
+      flex: 1 0 100%;
+      height: 100%;
+    }
+
+    .slide img, .slide video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+@keyframes slide {
+  /* Image 1 */
+  0%   { transform: translateX(0%); }
+  7%   { transform: translateX(0%); }   /* image shows ~1s */
+  14%  { transform: translateX(-100%); } /* quick slide */
+
+  /* Video */
+  14%  { transform: translateX(-100%); }
+  100% { transform: translateX(-100%); } /* video shows ~13s */
+}
+
+    .home-text {
+      flex: 1;
+      padding: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: linear-gradient(to right, #4CAF50, #2E7D32);
+      padding: 15px 20px;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      box-sizing: border-box;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 16px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: 0.3s;
+      background-color: rgba(0,0,0,0.2);
+    }
+
+    nav a:hover {
+      background-color: #1B5E20;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Tururut Web</div>
+  <nav>
+    <a href="index.html"> Home</a>
+    <a href="about.html">About</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contacts.html">Contact</a>
+    <a href="skills.html"> Skills </a>
+  </nav>
+</header>
+
+<div class="welcome-box">
+  <!-- Slideshow -->
+  <div class="slideshow">
+    <div class="slides">
+      <div class="slide">
+        <img src="igop.jpg" alt="Slide 1">
+      </div>
+      <div class="slide">
+        <video muted autoplay loop>
+          <source src="oui.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <div class="home-text">
+    <h2>Welcome to Tururut Web</h2>
+    <p>
+      This is the home page of my personal website. Here you’ll find highlights of my work, 
+      creative projects, and achievements. The slideshow showcases some of my favorite designs 
+      and experiments, while the navigation bar lets you explore more about me, my skills, and 
+      how to get in touch. Enjoy browsing!
+    </p>
+  </div>
+</div>
+
+</body>
+</html>

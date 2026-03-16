@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<style>
+.contact-item {
+  display: flex;
+  flex-direction: column; /* stack icon above text */
+  align-items: center;
+  gap: 8px; /* space between icon and label */
+}
+
+.contact-item span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* CONTACT ICON BUTTONS */
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.contact-buttons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Platform colors */
+.facebook { background: #1877F2; }
+.instagram { background: radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5); }
+
+/* Image inside button */
+.contact-buttons a img {
+  width: 60%;   /* scale image inside circle */
+  height: 60%;
+  object-fit: contain;
+}
+
+/* Hover animation */
+.contact-buttons a:hover {
+  transform: translateY(-8px) rotate(10deg) scale(1.1);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.contact-buttons a::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255,255,255,0.2);
+  transform: rotate(45deg);
+  transition: 0.5s;
+}
+
+.contact-buttons a:hover::before {
+  top: 0;
+  left: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  align-items: center;    /* center horizontally */
+  background: radial-gradient(circle at top left,#a5d6a7,#2e7d32);
+  font-family: Arial;
+}
+
+.container {
+  background: white;
+  color: black;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 30px;
+  width: 70%;
+  min-height: 600px;
+  margin: 120px 0 40px 0;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* NAVBAR */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to right, #4CAF50, #2E7D32);
+  padding: 15px 20px;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  box-sizing: border-box;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  justify-content: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+  background-color: rgba(0,0,0,0.2);
+}
+
+nav a:hover {
+  background-color: #1B5E20;
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+  
+<header>
+  <div class="logo">Tururut Web</div>
+  <nav>
+    <a href="index.html"> Home</a>
+    <a href="about.html">About</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contacts.html">Contact</a>
+    <a href="skills.html"> Skills </a>
+  </nav>
+</header>
+
+<div class="container">
+   <h2>Wanted to talk privately? Here's my social media:</h2>
+  <p>Connect with me on social media:</p>
+
+  <div class="contact-buttons">
+    <div class="contact-item">
+      <a href="https://www.facebook.com/share/1UeekGN1p9/" target="_blank" class="facebook">
+        <img src="peysbok.png" alt="Facebook">
+      </a>
+      <span>Facebook</span>
+    </div>
+
+    <div class="contact-item">
+      <a href="https://www.instagram.com/solanamrwz?igsh=MTlpd2l3a3ZlN25pMQ==" target="_blank" class="instagram">
+        <img src="insta.jpeg" alt="Instagram">
+      </a>
+      <span>Instagram</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

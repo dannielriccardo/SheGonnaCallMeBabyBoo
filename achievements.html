@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievements</title>
+
+<style>
+    /* NAVBAR */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to right, #4CAF50, #2E7D32);
+  padding: 15px 20px; /* Reduced horizontal padding */
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  box-sizing: border-box; /* Prevent overflow */
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  justify-content: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+  background-color: rgba(0,0,0,0.2);
+}
+
+nav a:hover {
+  background-color: #1B5E20;
+  transform: scale(1.05);
+}
+    /* CONTENT SECTION */
+    .content {
+      margin-top: 120px;
+      text-align: center;
+      color: white;
+    }
+
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Parallax Sections */
+    .parallax {
+      height: 100vh;
+      background-attachment: fixed; 
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      font-size: 50px;
+      text-shadow: 2px 2px 10px black;
+    }
+
+    .img1 {
+      background-image: url("black.jpg");
+    }
+
+    .img2 {
+      background-image: url("depended.jpeg");
+    }
+
+
+
+    /* Optional content section between parallax images */
+    .content {
+      height: 1vh;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+    }
+  </style>
+
+<body>
+  <header>
+  <div class="logo">Tururut Web</div>
+  <nav>
+    <a href="index.html"> Home</a> 
+    <a href="about.html">About</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contacts.html">Contact</a>
+    <a href="skills.html"> Skills </a>
+  </nav>
+</header>
+
+  <div class="parallax img1"> This was my first performance in front of stage, for me this is achievement.</div>
+  <div class="content">
+  </div>
+
+  <div class="parallax img2">This is us after the final defense, thankfully it was successful and i am also thankful to our adviser sir sen because without him, we wouldn't know what should we do.</div>
+  <div class="content">More Content</div>
+
+
+
+
+</style>
+</head>
+<body>
+
+<nav>
+
+
+</body>
+</html>
